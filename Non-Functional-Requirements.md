@@ -2,4 +2,5 @@
 | - | --- | --- | - |
 | 1 | x | As a user I want to see the approximate price of delivery by using 'Posta Moldovei' | 
 | 2 | x | Platform should be able to handle 500 concomitant users | 
-| |  x | Platform should be able to handle 500 concomitant users ​|
+| 3 | x | An email confirmation about successful registration should come in less than 5 minutes ​|
+| 3 | x | An email confirmation about successful registration should come in less than 5 minutes ​​|
