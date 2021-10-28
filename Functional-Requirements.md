@@ -8,5 +8,5 @@
 | 6 | [Statistic](https://github.com/gogo6ar/auction/issues/7) | As a user I want to see statistic of auction event (price, count of active users in event)  |
 | 7 | [Group chat](https://github.com/gogo6ar/auction/issues/8) | As a user I want to have a chat in auction event to communicate with other users  |
 | 8 | [Event blocking for admin](https://github.com/gogo6ar/auction/issues/9) | As an admin I want to be able to block auction events  |
-| 9 | [ad](https://github.com/gogo6ar/auction/issues/2) | As an admin I want to be able to view list of all users, create new users, update and delete  |
-| 10 | [ad](https://github.com/gogo6ar/auction/issues/2) | As a user I want to have a chat with sellers to discuss all the details after winning the auction |
+| 9 | [ad](https://github.com/gogo6ar/auction/issues/10) | As an admin I want to be able to view list of all users, create new users, update and delete  |
+| 10 | [ad](https://github.com/gogo6ar/auction/issues/11) | As a user I want to have a chat with sellers to discuss all the details after winning the auction |
