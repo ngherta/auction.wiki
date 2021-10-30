@@ -1,4 +1,4 @@
-| # | Issue | Functional Requirements	 | Test case |
+| # | Issue | Description	 | Test case |
 | - | --- | --- | - |
 | 1 | [Registration/authentication](https://github.com/gogo6ar/auction/issues/2) | As a user I want to register and login by email or login in the system | 
 | 2 | [Creating auction-events feature](https://github.com/gogo6ar/auction/issues/3) | As a user I want to create auction-events |
