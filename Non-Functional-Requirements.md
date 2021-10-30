@@ -1,4 +1,4 @@
-| # | Requirement | Functional Requirements	 | Test case |
+| # | Requirement | Description	 | Test case |
 | - | --- | --- | - |
 | 1 | [Notification time](https://github.com/gogo6ar/auction/issues/13) | Notifications/emails sent to users or advertisers should not take more than 2 minutes | 
 | 2 | [Concurrent user handling](https://github.com/gogo6ar/auction/issues/12) | Platform should be able to handle 500 concomitant users | 
