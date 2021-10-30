@@ -4,4 +4,4 @@
 
 ### Layered application architecture
 
-![12](https://ibb.co/RTCGPBw)
+<img src="img/backendComponents and connectors view.png">
