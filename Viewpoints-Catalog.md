@@ -4,4 +4,4 @@
 
 ### Layered application architecture
 
-<img src="img/backendComponents and connectors view.png">
+<img src="img/Components_connectors.png">
