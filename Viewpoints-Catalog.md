@@ -4,4 +4,4 @@
 
 ### Layered application architecture
 
-![](https://drive.google.com/file/d/1yPK-nIthDcT5Yq_eUFrHiO58yuLTyyHo/view?usp=sharing)
+![](https://icedrive.net/0/d55LxWFgBN)
