@@ -22,3 +22,9 @@
 
 <img src="img/repository.png">
 
+## Deployment viewpoint
+
+<img src="img/Deployment.png">
+
+
+
