@@ -2,6 +2,8 @@
 
 ### Components and connectors view
 
+<img src="img/Component.png">
+
 ### Layered application architecture
 
 <img src="img/Components_connectors.png">
