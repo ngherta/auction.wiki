@@ -6,9 +6,9 @@
 
 <img src="img/Components_connectors.png">
 
-### OAuth 2 Protocol authentication workflow
+### JWT Protocol authentication workflow
 
-<img src="img/OAuth.png">
+<img src="img/jwt.png">
 
 
 
