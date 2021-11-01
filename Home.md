@@ -9,7 +9,7 @@ One of the reasons I chose this project is because I chose project for my bachel
 My customer is a man between 18-45 years old, he/she collects something or just wants to buy some rare item and get emotions.
 Thanks to this project, the customer will be able to buy/sell products of interest to him, which cannot be found simply in a store or even on the Internet.
 
-##Core functionalities:
+## Core functionalities:
 
 ### Web application:
 * possibility to create auction event for selling goods;
