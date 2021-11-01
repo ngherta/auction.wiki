@@ -1,5 +1,9 @@
 ## Functional Viewpoint
 
+### Frontend view
+
+<img src="img/FrontEnd.png">
+
 ### Components and connectors view
 
 <img src="img/Component.png">
