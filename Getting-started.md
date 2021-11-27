@@ -9,6 +9,11 @@
 1. Install IntelliJ IDEA, any version.
 2. Make sure Maven will resolve and download all of the dependencies.
 3. Make some adjustments to **application.properties** file regarding database connection configuration, which is located in ..backend\src\main\resources
+* Connection url for database on port 5432
+`spring.datasource.url=jdbc:postgresql://localhost:5432/postgres`
+* Username and password
+`spring.datasource.username=postgres`
+`spring.datasource.password=postgres`
 
 
 
