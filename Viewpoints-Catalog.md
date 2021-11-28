@@ -22,7 +22,7 @@
 
 ### Entity relationship diagram
 
-<img src="img/diagram-intel.png>
+<img src="img/diagram-intel.png">
 
 ### Repository view
 
