@@ -1,1 +1,1 @@
-* (asd)[endpoints/as.md]
+* [asd](endpoints/as.md)
