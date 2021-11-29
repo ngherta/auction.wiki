@@ -24,7 +24,7 @@ Used to collect a Token for a registered User.
 
 ```json
 {
-    "username": "[valid email address]",
+    "email": "[valid email address]",
     "password": "[password in plain text]"
 }
 ```
@@ -33,8 +33,8 @@ Used to collect a Token for a registered User.
 
 ```json
 {
-    "username": "iloveauth@example.com",
-    "password": "abcd1234"
+    "email": "user@lot.com",
+    "password": "azsxdc123"
 }
 ```
 
@@ -46,7 +46,19 @@ Used to collect a Token for a registered User.
 
 ```json
 {
-    "token": "93144b288eb1fdccbe46d6fc0f241a51766ecd3d"
+    "token" : "93144b288eb1fdccbe46d6fc0f241a51766ecd3d",
+    "type"  : "Bearer",
+    "userDto" : 
+    {
+         "id" : "1",
+         "firstName" : "Evghenii",
+         "lastName" : "Ivanov",
+         "email" : "user@lot.md",
+         "roles" : 
+         {
+             "name" : "USER"
+         }
+    }
 }
 ```
 
