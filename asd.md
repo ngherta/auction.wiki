@@ -16,7 +16,9 @@ Used to register new User.
 ```json
 {
     "email": "[valid email address]",
-    "password": "[password in plain text]"
+    "password": "[password in plain text]",
+    "firstName": "[valid first name]",
+    "lastName": "[valid last name]",
 }
 ```
 
@@ -25,7 +27,9 @@ Used to register new User.
 ```json
 {
     "email": "user@lot.com",
-    "password": "azsxdc123"
+    "password": "azsxdc123",
+    "firstName": "Evghenii",
+    "lastName": "Ivanov"
 }
 ```
 
@@ -43,7 +47,7 @@ Used to register new User.
 
 ## Error Response
 
-**Condition** : If 'username' and 'password' combination already in use.
+**Condition** : If 'username' or 'password' already in use.
 
 **Code** : `400 BAD REQUEST`
 
