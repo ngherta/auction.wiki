@@ -1,4 +1,4 @@
-- [Login](#login)
+- [Login](#login) : 'POST /singin'
 
 
 
