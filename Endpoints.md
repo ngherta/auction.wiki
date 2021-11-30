@@ -1,7 +1,7 @@
 - [Register](#register) : `POST /singup`
 - [Login](#login) : `POST /singin`
 - [Create new auction event](#create-new-auction-event) : `POST /api/auction`
-- [User](#user-controller---apiusers) : `REST Api`
+- [User](#crud-for-user-apiusers) : `CRUD REST Api`
 
 
 # Register
