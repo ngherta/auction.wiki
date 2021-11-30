@@ -226,7 +226,7 @@ Used to create new auction event.
 ```
 
 
-# CRUD for User
+# CRUD for User ("/api/users)
 | Endpoint  | Method |  Security| Parameters | Response status| Response body |
 | -------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 |  `/`  | `GET`  | Private |     | 200  |  Page with users  |
