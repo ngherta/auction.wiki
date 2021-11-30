@@ -4,7 +4,7 @@ The general concept behind a token-based authentication system is simple. Allow 
 
 ### User Roles
 * ROLE_USER - Customer role.
-* ROLE_ADMIN - Administrator role which manages the website. See more about admin features
+* ROLE_ADMIN - Administrator role which manages the website. 
 
 
 ## User Registration, User Login and Authorization process.
