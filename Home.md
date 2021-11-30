@@ -1,5 +1,17 @@
 Welcome to the LOT wiki!
 
+## Content
+* [Getting started](https://github.com/gogo6ar/auction/wiki/Getting-started)
+* [Functional requirements](https://github.com/gogo6ar/auction/wiki/Functional-Requirements)
+* [Non-functional requirements](https://github.com/gogo6ar/auction/wiki/Non-Functional-Requirements)
+* [Viewpoints Catalog](https://github.com/gogo6ar/auction/wiki/Viewpoints-Catalog)
+* [Progress board](https://github.com/gogo6ar/auction/projects/1)
+* [Backlog](https://github.com/gogo6ar/auction/issues)
+* [Endpoints](https://github.com/gogo6ar/auction/wiki/Endpoints)
+* [Database migration](https://github.com/gogo6ar/auction/wiki/Database-migration)
+* [Security](https://github.com/gogo6ar/auction/wiki/Security)
+* [Logging](https://github.com/gogo6ar/auction/wiki/Logging)
+
 LOT is a platform for creating events of buying and selling goods by offering them up for bid, taking bids, and then selling the item to the highest bidder or buying the item from the lowest bidder
 
 My customer is a person that is collect interested in selling something or just wants to buy some rare item and get emotions.
@@ -25,20 +37,6 @@ Thanks to this project, the customer will be able to buy/sell products of intere
 
 ### IoT:
 * create a button that you increase your bid by clicking.
-
-
-## Content
-* [Getting started](https://github.com/gogo6ar/auction/wiki/Getting-started)
-* [Functional requirements](https://github.com/gogo6ar/auction/wiki/Functional-Requirements)
-* [Non-functional requirements](https://github.com/gogo6ar/auction/wiki/Non-Functional-Requirements)
-* [Viewpoints Catalog](https://github.com/gogo6ar/auction/wiki/Viewpoints-Catalog)
-* [Progress board](https://github.com/gogo6ar/auction/projects/1)
-* [Backlog](https://github.com/gogo6ar/auction/issues)
-* [Endpoints](https://github.com/gogo6ar/auction/wiki/Endpoints)
-* [Database migration](https://github.com/gogo6ar/auction/wiki/Database-migration)
-* [Security](https://github.com/gogo6ar/auction/wiki/Security)
-* [Logging](https://github.com/gogo6ar/auction/wiki/Logging)
-
 
 
 
