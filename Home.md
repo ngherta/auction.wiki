@@ -28,8 +28,17 @@ Thanks to this project, the customer will be able to buy/sell products of intere
 
 
 ## Content
+* [Getting started](https://github.com/gogo6ar/auction/wiki/Getting-started)
 * [Functional requirements](https://github.com/gogo6ar/auction/wiki/Functional-Requirements)
 * [Non-functional requirements](https://github.com/gogo6ar/auction/wiki/Non-Functional-Requirements)
 * [Viewpoints Catalog](https://github.com/gogo6ar/auction/wiki/Viewpoints-Catalog)
 * [Progress board](https://github.com/gogo6ar/auction/projects/1)
 * [Backlog](https://github.com/gogo6ar/auction/issues)
+* [Endpoints](https://github.com/gogo6ar/auction/wiki/Endpoints)
+* [Database migration](https://github.com/gogo6ar/auction/wiki/Database-migration)
+* [Security](https://github.com/gogo6ar/auction/wiki/Security)
+* [Logging](https://github.com/gogo6ar/auction/wiki/Logging)
+
+
+
+
