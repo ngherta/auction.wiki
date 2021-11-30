@@ -191,7 +191,7 @@ Used to create new auction event.
 
 ```json
 {
-    ""title": "Kärcher WET AND DRY VACUUM CLEANER WD 4",
+    "title": "Kärcher WET AND DRY VACUUM CLEANER WD 4",
     "description": "The Kärcher WD 4 Wet & Dry vacuum cleaner makes light work of the toughest cleaning 
                     jobs, for the car, garage and garden. The WD 4 is super-powerful with a power consumption
                     of just 1,000 watts and a robust 20L plastic container. ",
@@ -206,7 +206,7 @@ Used to create new auction event.
     "images": 
     {
          "url" : "https://s1.kaercher-media.com/products/13481500/main/1/d0.jpg" ​
-   ​ }
+   ​ },
     "genDate": "2021-04-23T18:25:43.511Z",
 }
 ```
@@ -224,3 +224,17 @@ Used to create new auction event.
         "message" : "Start price could not be null."
 }
 ```
+
+
+# CRUD for User
+| Endpoint  | Method |  Security| Parameters | Response status| Response body |
+| -------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+|  `/`  | `GET`  | Private |     | 200  |  Page with users  |
+|  `/id`  | `GET`  | Private |  Path: "id"   | 200  |  Page of user  |
+|  `/`  | `POST`  | Public |  Body: {email, password, firstName, lastName}   | 200  |  {email, firstName, lastName, token}  |
+|  `/{id}`  | `PUT`  | Private | Path: "id", Body: {email, password, firstName, lastName}   | 200  |  {email, firstName, lastName}  |
+|  `/{id}`  | `DELETE`  | Private |  Path: "id"   | 200  |  "User deleted!"  |
+
+
+
+
