@@ -1,1 +1,46 @@
-asd
+<table>
+  <thead>
+    <tr>
+      <th>Frontend component</th>
+      <th>Path</th>
+      <th>Backend endpoint</th>
+    </tr>
+  </thead>
+  <tbody>
+	<tr>
+      <td>user.service.ts</td>
+      <td>/api/user/**</td>
+      <td>UserController.java</td>
+    </tr>
+    <tr>
+      <td>auction.service.ts</td>
+      <td>/api/auction/**</td>
+      <td>AuctionEventController.java</td>
+    </tr>
+    <tr>
+      <td>auth.service.ts</td>
+      <td>/api/auth/**</td>
+      <td>AuthController.java</td>
+    </tr>
+	<tr>
+      <td>auth.service.ts</td>
+      <td>/api/auth/**</td>
+      <td>AuthController.java</td>
+    </tr>
+	<tr>
+      <td>betting.service.ts</td>
+      <td>/api/bids/**</td>
+      <td>AuctionAction.java</td>
+    </tr>
+	<tr>
+      <td>category.service.ts</td>
+      <td>/api/category/**</td>
+      <td>CategoryController.java</td>
+    </tr>
+	<tr>
+      <td>statistic.service.ts</td>
+      <td>/api/statistic/**</td>
+      <td>StatisticController.java</td>
+    </tr>
+  </tbody>
+</table>
