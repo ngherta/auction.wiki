@@ -17,7 +17,11 @@ These instructions will get you a copy of the project up and running on your loc
 `spring.datasource.username=postgres`
 `spring.datasource.password=postgres`
 
+# Frontend application
 
-
-
-
+1. You can use an IDE if you want (WebStorm), but you can do just fine without one.
+2. Install latest version of NodeJS and npm.
+3. Install latest version of Vue CLI (latest version is 4.5.x)
+4. Go to auction directory, and open a CMD.
+5. Run command "npm install" to install all the required libraries locally.
+6. Run command "vue-cli-service serve" to run the application. When it is up, navigate to `localhost:8081/` (you can change port number in "vue.config")
