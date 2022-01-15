@@ -11,7 +11,7 @@
 
   <tbody>
     <tr>
-      <td>Registration for users. Advertiser enters valid credentials.</td>
+      <td>Registration for users. User enters valid credentials.</td>
       <td>System is up and running</td>
       <td>User clicks on the register button</td>
       <td>User is redirected to the login page</td>
