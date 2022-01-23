@@ -25,11 +25,25 @@
       <td>Incorrect mandatory field</td>
     </tr>
     <tr>
-      <td>Betting system for auction. User try to make a bid when auction has status FINISHED or EXPECTATION</td>
-      <td>Auction event must have status EXPECTATION or FINISHED</td>
-      <td>User clicks on the betting button</td>
-      <td>User receive an exception that this auction is not ACTIVE</td>
-      <td>Incorrect status</td>
+      <td>Create new auction. User enters invalid data.</td>
+      <td>User is logged in</td>
+      <td>User clicks on the create button</td>
+      <td>User create new auction</td>
+      <td>System is not running</td>
     </tr>
+    <tr>
+      <td>Update user data. User change required field on empty</td>
+      <td>System is up and running</td>
+      <td>User doesn't enter one of required fields and clicks on update button</td>
+      <td>User receive an exception that field is empty</td>
+      <td>Invalid entered data</td>
+    </tr>
+    <tr>
+      <td>Admin blocks an user. This user can't login</td>
+      <td>Need to have user and admin account</td>
+      <td>Admin go to admin page and blocks an user</td>
+      <td>User can't login</td>
+      <td>Admin is user</td>
+    </tr> 
   </tbody>
 </table>
