@@ -47,9 +47,3 @@
 2. User enters finish price _(example: 10 USD)_ less than start price _(example: 11 USD)_.
 3. System check if price is correct.
 4. User can't submit a form.
-
-## Scenario 8
-
-## Scenario 9
-
-## Scenario 10
